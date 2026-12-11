@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+
+{% block titulo %}Vehículos - Musk Parking{% endblock %}
+{% block pagina %}vehiculos{% endblock %}
+
+{% block contenido %}
+<h1>Vehículos</h1>
+
+<form id="formulario" class="tarjeta">
+    <label>Placa <input type="text" id="placa" required></label>
+    <label>Tipo
+        <select id="tipo" required>
+            <option value="">Seleccione</option>
+            <option>AUTO</option>
+            <option>MOTO</option>
+            <option>CAMIONETA</option>
+        </select>
+    </label>
+    <label>Marca <input type="text" id="marca"></label>
+    <label>Modelo <input type="text" id="modelo"></label>
+    <label>CI del propietario <input type="number" id="ci_propietario" required></label>
+    <button type="submit">Guardar</button>
+</form>
+
+<table>
+    <thead>
+        <tr>
+            <th>ID</th><th>Placa</th><th>Tipo</th><th>Marca</th><th>Modelo</th><th>CI propietario</th>
+            
+        </tr>
+    </thead>
+    <tbody id="tabla"></tbody>
+</table>
+{% endblock %}

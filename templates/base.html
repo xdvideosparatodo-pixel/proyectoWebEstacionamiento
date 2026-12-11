@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% block titulo %}Musk Parking{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+{% block menu %}
+<header class="barra">
+    <span class="marca">Musk Parking</span>
+    <nav>
+        <a href="/">Inicio</a>
+        <a href="/registros">Ingreso y salida</a>
+        <a href="/vehiculos">Vehículos</a>
+        <a href="/espacios">Espacios</a>
+        <a href="/tarifas">Tarifas</a>
+        <a href="/reportes" class="solo-admin">Reportes</a>
+    </nav>
+    <div class="sesion">
+        <span id="usuario"></span>
+        <button type="button" id="btnSalir">Salir</button>
+    </div>
+</header>
+{% endblock %}
+
+<main data-pagina="{% block pagina %}{% endblock %}">
+    {% block contenido %}{% endblock %}
+</main>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

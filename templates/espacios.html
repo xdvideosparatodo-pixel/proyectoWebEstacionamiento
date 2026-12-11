@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+
+{% block titulo %}Espacios - Musk Parking{% endblock %}
+{% block pagina %}espacios{% endblock %}
+
+{% block contenido %}
+<h1>Espacios</h1>
+
+<form id="formulario" class="tarjeta solo-admin">
+    <label>Código <input type="text" id="codigo" required></label>
+    <label>Zona <input type="text" id="zona"></label>
+    <label>Tipo
+        <select id="tipo" required>
+            <option value="">Seleccione</option>
+            <option>AUTO</option>
+            <option>MOTO</option>
+            <option>CAMIONETA</option>
+        </select>
+    </label>
+    <label>Estado
+        <select id="estado">
+            <option>DISPONIBLE</option>
+            <option>OCUPADO</option>
+            <option>MANTENIMIENTO</option>
+        </select>
+    </label>
+    <button type="submit">Guardar</button>
+    <button type="button" id="btnCancelar">Cancelar</button>
+</form>
+
+<table>
+    <thead>
+        <tr>
+            <th>ID</th><th>Código</th><th>Zona</th><th>Tipo</th><th>Estado</th>
+            <th class="solo-admin">Acciones</th>
+        </tr>
+    </thead>
+    <tbody id="tabla"></tbody>
+</table>
+{% endblock %}

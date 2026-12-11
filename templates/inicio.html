@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+
+{% block titulo %}Inicio - Musk Parking{% endblock %}
+{% block pagina %}inicio{% endblock %}
+
+{% block contenido %}
+<h1>Estado del estacionamiento</h1>
+
+<section class="datos">
+    <div class="dato"><strong id="datoDisponibles">-</strong> espacios disponibles</div>
+    <div class="dato"><strong id="datoOcupados">-</strong> espacios ocupados</div>
+    <div class="dato"><strong id="datoDentro">-</strong> vehículos dentro</div>
+    <div class="dato"><strong id="datoHoy">-</strong> Bs cobrados hoy</div>
+</section>
+
+<h2>Espacios disponibles</h2>
+<table>
+    <thead>
+        <tr><th>Código</th><th>Zona</th><th>Tipo</th></tr>
+    </thead>
+    <tbody id="tablaDisponibles"></tbody>
+</table>
+{% endblock %}

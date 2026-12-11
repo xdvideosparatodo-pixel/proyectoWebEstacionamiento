@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+
+{% block titulo %}Tarifas - Musk Parking{% endblock %}
+{% block pagina %}tarifas{% endblock %}
+
+{% block contenido %}
+<h1>Tarifas</h1>
+
+<form id="formulario" class="tarjeta solo-admin">
+    <label>Tipo
+        <select id="tipo" required>
+            <option value="">Seleccione</option>
+            <option>AUTO</option>
+            <option>MOTO</option>
+            <option>CAMIONETA</option>
+        </select>
+    </label>
+    <label>Precio por hora (Bs) <input type="number" step="0.01" id="precio_hora" required></label>
+    <label>Tope por día (Bs) <input type="number" step="0.01" id="precio_dia_max" required></label>
+    <label>Estado
+        <select id="estado">
+            <option>VIGENTE</option>
+            <option>INACTIVA</option>
+        </select>
+    </label>
+    <button type="submit">Guardar</button>
+</form>
+
+<table>
+    <thead>
+        <tr>
+            <th>ID</th><th>Tipo</th><th>Precio por hora</th><th>Tope por día</th><th>Estado</th>
+            
+        </tr>
+    </thead>
+    <tbody id="tabla"></tbody>
+</table>
+{% endblock %}

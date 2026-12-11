@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+
+{% block titulo %}Reportes - Musk Parking{% endblock %}
+{% block pagina %}reportes{% endblock %}
+
+{% block contenido %}
+<h1>Reportes</h1>
+
+<form id="formReporte" class="tarjeta">
+    <label>Desde <input type="date" id="desde" required></label>
+    <label>Hasta <input type="date" id="hasta" required></label>
+    <button type="submit">Generar reporte</button>
+</form>
+
+<h2>Ingresos económicos por fecha</h2>
+<table>
+    <thead>
+        <tr><th>Fecha</th><th>Vehículos cobrados</th><th>Total (Bs)</th></tr>
+    </thead>
+    <tbody id="tablaIngresos"></tbody>
+</table>
+<p>Total del período: <strong id="totalPeriodo">0</strong> Bs</p>
+
+<h2>Ocupación por fecha</h2>
+<table>
+    <thead>
+        <tr><th>Fecha</th><th>Ingresos de vehículos</th><th>Espacios utilizados</th></tr>
+    </thead>
+    <tbody id="tablaOcupacion"></tbody>
+</table>
+{% endblock %}

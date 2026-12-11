@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+
+{% block titulo %}Iniciar sesión - Musk Parking{% endblock %}
+
+{% block menu %}{% endblock %}
+
+{% block contenido %}
+<section class="login">
+    <h1>Musk Parking</h1>
+    <p>Sistema de control de estacionamientos</p>
+
+    <form id="formLogin">
+        <label>Usuario
+            <input type="text" id="username" required autofocus>
+        </label>
+        <label>Contraseña
+            <input type="password" id="password" required>
+        </label>
+        <button type="submit">Iniciar sesión</button>
+        <p id="mensaje" class="error"></p>
+    </form>
+</section>
+{% endblock %}

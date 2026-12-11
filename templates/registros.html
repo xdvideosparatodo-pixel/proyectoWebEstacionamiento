@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+
+{% block titulo %}Ingreso y salida - Musk Parking{% endblock %}
+{% block pagina %}registros{% endblock %}
+
+{% block contenido %}
+<h1>Ingreso y salida de vehículos</h1>
+
+<form id="formIngreso" class="tarjeta">
+    <label>Vehículo
+        <select id="id_vehiculo" required></select>
+    </label>
+    <button type="submit">Registrar ingreso</button>
+</form>
+
+<h2>Vehículos estacionados</h2>
+<table>
+    <thead>
+        <tr><th>Ticket</th><th>Placa</th><th>Tipo</th><th>Espacio</th><th>Zona</th><th>Ingreso</th><th>Acción</th></tr>
+    </thead>
+    <tbody id="tablaActivos"></tbody>
+</table>
+{% endblock %}
